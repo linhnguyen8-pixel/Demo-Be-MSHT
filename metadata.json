@@ -1,0 +1,6 @@
+{
+  "name": "VPBank Cashback & Be Webview",
+  "description": "Luồng mua sắm hoàn tiền từ VPBank kết nối Webview Be với các tính năng đặt xe, giao hàng và đặt thức ăn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
